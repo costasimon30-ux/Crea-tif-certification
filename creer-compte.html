@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Créez votre compte</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/scroll.css">
+    <link rel="stylesheet" href="css/cookies.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/petitecran.css">
+    <link rel="stylesheet" href="css/creer-compte.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+
+    <header>
+        <div id="logo">
+            <i class="fa-solid fa-scissors"></i>
+            <p><a href="index.html">Créa'Tif</a></p>
+        </div>
+        <div id="boutonsheader">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="coiffeur.html">Coiffeur</a></li>
+                <li><a href="barbier.html">Barbier</a></li>
+                <li><a href="rdv.html">Prendre RDV</a></li>
+            </ul>
+        </div>
+        <div id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section>
+        <h1>Créez votre compte client</h1>
+        <form action="traitement.html" method="get" id="creacompte">
+            <div class="input-group">
+                <input type="text" id="login" name="login" placeholder=" ">
+                <label for="login"><i class="fa-solid fa-user"></i> Login</label>
+                <p class="msg-erreur-login"></p>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="password" name="password" placeholder=" ">
+                <label for="password"><i class="fa-solid fa-lock"></i> Mot de passe</label>
+                <button id="generer">Génerer un mot passe aléatoire</button>
+                <p class="msg-erreur-pass"></p>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" name="email" placeholder=" ">
+                <label for="email"><i class="fa-solid fa-at"></i> Adresse e-mail</label>
+                <p class="msg-erreur-email"></p>
+            </div>
+
+            <button type="submit">Valider</button>
+        </form>
+    </section>
+
+    <footer>
+        <div id="footerprestations" class="footers">
+            <p>Nos prestations</p>
+            <ul>
+                <li>Coupe homme et femme</li>
+                <li>Coloration</li>
+                <li>Mèches et balayage</li>
+                <li>Soins capillaires</li>
+                <li>Barbier</li>
+            </ul>
+        </div>
+        <div id="footernavigation" class="footers">
+            <p>Navigation</p>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="coiffeur.html">Coiffeur</a></li>
+                <li><a href="barbier.html">Barbier</a></li>
+                <li><a href="rdv.html">Prendre RDV</a></li>
+            </ul>
+        </div>
+        <div id="droitsreseaux" class="footers">
+            <p>&copy; All rights reserved</p>
+            <div id="reseaux">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookiesaccept">
+        <div>
+            <p>
+            <span>Ce site web utilise des cookies</span><br>
+            Les cookies nous permettent de personnaliser le contenu des annonces, d'offrir des fonctionnalités<br>
+            relatives aux médias sociaux et d'analyser notre trafic. Nous partageons également des informations<br>
+            sur l'utilisation de notre site avec nos partenaires de médias sociaux, de publicité et d'analyse; qui<br>
+            peuvent combiner celles-ci avec d'autres informations que vous leur avez fournies ou qu'ils ont<br>
+            collectées lors de votre utilisation de leurs services.<br>
+            <a href="https://www.google.com/"><i>Refuser les cookies.</i></a> En refusant les cookies, vous quitterez alors notre site.
+        </div> 
+            <button onclick="acceptCookies()">accepter</button>
+        </p>
+    </div>
+
+    <script src="Librairie js-cookie/js-cookie.min.js"></script>
+    <script class="js" src="script.js"></script>
+</body>
+</html>

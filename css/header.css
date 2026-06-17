@@ -1,0 +1,114 @@
+/* ============================================================
+        POLICES
+   ============================================================ */
+
+    @import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
+
+/* ============================================================
+        HEADER, NAVIGATION & LOGO
+   ============================================================ */
+header {
+
+    background-color: #272C2F;
+    height: 100px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: stretch;
+    padding-left: 20px;
+}
+
+
+#logo {
+    display: flex;
+    align-items: center;
+}
+
+.fa-scissors {
+    width: 50px;
+    height: 50px;
+    transform: translateY(50%);
+    color: aliceblue;
+}
+
+#logo p a {
+    font-family: "Qwitcher Grypen", cursive;
+    font-size: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+#logo p a:hover {
+    text-shadow: 0 0 15px white; 
+}
+
+#boutonsheader ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+#boutonsheader ul li a {
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    height: 100%;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 18px;
+    text-transform: uppercase;
+    transition: 0.4s;
+}
+
+/* ============================================================
+        NAVIGATION GRANDS ECRANS
+   ============================================================ */
+
+#boutonsheader ul li a:hover {
+    background-color: #D2794F;
+    color: #272C2F;
+}
+
+#boutonsheader ul li.actif a {
+    background-color: #D2794F;
+}
+
+/* ============================================================
+        MENU BURGER (structure uniquement, animations dans petitecran.css)
+   ============================================================ */
+#burgernav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; 
+    height: 500px;
+    background-color: #272C2F;
+    z-index: 100;
+    transform: translateX(-100%); 
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    transition: 0.7s;
+}
+#burgernav.active {
+    transform: translateX(0); 
+    transition: 0.7s;
+}
+#burgernav a {
+    padding: 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    color:#9e5a2c;
+    cursor: pointer;
+}
+#burgernav a:hover {
+    background-color: #9e5a2c;
+    color: aliceblue;
+}
+
+#burger {
+    display: none;
+}

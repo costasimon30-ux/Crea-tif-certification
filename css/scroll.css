@@ -1,0 +1,11 @@
+/* scroll qui se remplis quand on descend sur les pages */
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 10px;
+    height: 0%;
+    background-color: #D2794F;
+    z-index: 9999;
+    border-radius: 0 0 0 3px;
+}

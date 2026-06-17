@@ -1,0 +1,283 @@
+/* ============================================================
+        BASE
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Roboto", sans-serif;
+    width: 100%;
+}
+
+
+/* ============================================================
+        SECTION BIENVENUE
+   ============================================================ */
+section {
+    min-height: 500px;
+    height: auto;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    overflow: hidden;
+}
+
+section::after {
+    content: '';
+    background-image: url(../img/slider.jpg);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0; left: 0;
+    height: 100%; width: 100%;
+    animation: zoomimg 20s infinite;
+    filter: brightness(35%);
+    z-index: 1;
+}
+
+@keyframes zoomimg {
+    50% { transform: scale(1.5); }
+    100% { transform: scale(1); }
+}
+
+section h1, section p, .btn-rdvacceuil {
+    position: relative;
+    z-index: 2;
+}
+
+section h1 {
+    color: #D2794F;
+    font-size: 60px;
+    text-transform: uppercase;
+    margin: 0;
+    padding-top: 20px;
+}
+
+section p {
+    font-size: 20px;
+    color: aliceblue;
+    line-height: 1.6;
+}
+
+.btn-rdvacceuil {
+    margin-top: 30px;
+    padding: 15px 25px;
+    border: 3px solid #D2794F;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #D2794F;
+    text-transform: uppercase;
+    font-size: 25px;
+    transition: 0.4s;
+}
+
+.btn-rdvacceuil:hover {
+    background-color: #272C2F;
+    border-color: #272C2F;
+    color: white;
+}
+
+/* ============================================================
+        ARTICLE ET SERVICES
+   ============================================================ */
+article {
+    background-color: #B6A996;
+    padding: 50px 0;
+}
+
+#espaces {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+#coiffure, #barbier, #rdv {
+    position: relative;
+    height: 300px;
+    width: 220px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#coiffure img, #barbier img, #rdv img {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    transition: 0.8s ease-in-out;
+}
+
+#coiffure:hover img, #barbier:hover img, #rdv:hover img {
+    transform: scale(1.2);
+    filter: brightness(50%);
+}
+
+#coiffure h2, #barbier h2, #rdv h2 {
+    position: relative;
+    z-index: 2;
+    color: #da6211;
+    font-size: 28px;
+    text-transform: uppercase;
+    margin: 0;
+    pointer-events: none;
+    text-align: center;
+}
+
+#coiffure h3, #barbier h3, #rdv h3 {
+    position: relative;
+    z-index: 2;
+    color: #DED500;
+    font-size: 20px;
+    margin: 0;
+    pointer-events: none;
+    text-align: center;
+}
+
+/* ============================================================
+        PRESENTATION & DESCRIPTION
+   ============================================================ */
+#texte {
+    background-color: #fff5dd;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#presentationetimg {
+    display: block; /* sans ça mon float marche pas*/
+    overflow: hidden; /* le float s'arrête aux limite de la div */
+}
+
+#presentationetimg img {
+    float: right; 
+    width: 450px;
+    height: 300px;
+    margin: 0 0 20px 20px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+#descriptionsalon h2 {
+    color: #da6211;
+    margin-top: 0;
+}
+
+#descriptionsalon h3 {
+    color: #D2794F;
+}
+
+#descriptionsalon ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+#descriptionsalon li span {
+    font-weight: bold;
+}
+
+/* ============================================================
+        PORTRAITS D'EQUIPE
+   ============================================================ */
+#portraits {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+hr {
+    border: none;
+    border-top: 2px dotted #929292;
+    width: 95%;
+    margin: 40px auto;
+    opacity: 0.5;
+}
+.portrait {
+    width: 165px;
+    height: 250px;
+    position: relative;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.portrait:hover {
+    background-color: #ffffff;
+    transition: 0.5s;
+}
+.portrait::after {
+    content: '';
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 1px solid #272C2F;
+    background-size: cover;
+    background-position: center;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#paul::after {
+    background-image: url(../img/index-5.jpg);
+}
+#julie::after {
+    background-image: url(../img/index-6.jpg);
+}
+#alex::after {
+    background-image: url(../img/index-7.jpg);
+}
+#remy::after {
+    background-image: url(../img/index-8.jpg);
+}
+.role {
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+    width: 100%;
+}
+
+/* ============================================================
+        BOUTON PRENDRE RDV
+   ============================================================ */
+#prenezrdv {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+}
+#prenezrdv h1 {
+    margin: 0;
+}
+#prenezrdv h1 a {
+    text-decoration: none;
+    cursor: pointer;
+    color: #da6211;
+    font-size: 50px;
+    letter-spacing: 1px;
+    transition: 0.4s;
+}
+#prenezrdv h1 a:hover {
+    color: #9e5a2c;
+    transition: 0.4s;
+}
+
+
+

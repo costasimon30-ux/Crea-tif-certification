@@ -1,0 +1,55 @@
+/********************* FOOTER ******************/
+footer {
+    background-color: #272C2F;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.footers {
+    width: 100%;
+    max-width: 350px;
+    height: 100%;
+    padding: 40px;
+    color: #da6211;
+}
+.footers p {
+    text-transform: none;
+    font-weight: bold;
+    font-size: 17px;
+}
+#footerprestations ul li{
+    font-size: 15px;
+    text-transform: none;
+}
+#footernavigation ul li a{
+    text-decoration: none;
+    text-transform: none;
+    color: #da6211;
+    font-size: 15px;
+    transition: 0.4s;
+}
+#footernavigation ul li a:hover {
+    color: #fff5dd;
+    transition: 0.4s;
+    opacity: 0.7;
+}
+#reseaux {
+    text-align: center;
+    font-size: 27px;
+    display: flex;
+    width: 60%;
+    justify-content: space-around;
+}
+#reseaux a {
+    color: #D2794F;
+    transition: 0.4s;
+}
+#reseaux a:hover {
+    color: aliceblue;
+    opacity: 0.7;
+    transition: 0.4s;
+}

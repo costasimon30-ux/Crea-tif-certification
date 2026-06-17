@@ -1,0 +1,146 @@
+body {
+        padding: 0;
+        margin: 0;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+        height: 100vh;
+        font-family: sans-serif;
+    }
+
+section{
+    grid-area: main;
+    background-color: #878b7f;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+section h1 {
+    margin: 0;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    background-color: #272C2F;
+    border-top: 2px dashed #EBF0F1;
+    position: relative;
+    color: #D2794F;
+    font-weight: 200;
+}
+section h1::after {
+    content: '';
+    position: absolute;
+    display: inline-block;
+    border-top: 150px solid #272C2F;
+    border-bottom: 60px solid transparent;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -200px;
+}
+
+#creacompte {
+    margin-top: 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 320px;
+}
+
+#creacompte .input-group {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+#creacompte .input-group input {
+    padding: 15px 10px;
+    border: 2px solid #272C2F;
+    border-radius: 5px;
+    background: transparent;
+    outline: none;
+    font-size: 1rem;
+    color: #272C2F;
+}
+
+#creacompte .input-group label {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    background-color: #878b7f;
+    padding: 0 5px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #272C2F;
+    transition: 0.2s;
+    pointer-events: none;
+}
+#creacompte .input-group label.active {
+    top: -12px;
+    font-size: 0.8rem;
+    color: #af623e;
+    background-color: #878b7f;
+    padding: 0 5px;
+}
+
+#creacompte .input-group input:focus {
+    border-color: #af623e;
+}
+
+#creacompte button {
+    padding: 15px;
+    background-color: #272C2F;
+    color: #EBF0F1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.4s;
+    margin-bottom: 10px;
+}
+
+#creacompte button:hover {
+    background-color: #D2794F;
+    transition: 0.4s;
+}
+
+#creacompte .input-group input.erreur {
+    border-color: rgb(150, 0, 0);
+}
+
+#creacompte .input-group label.erreur {
+    color: rgb(150, 0, 0);
+}
+
+#creacompte .msg-erreur-login,
+#creacompte .msg-erreur-pass,
+#creacompte .msg-erreur-email {
+    margin: 4px 0 0 5px;
+    font-size: 0.75rem;
+    color: rgb(150, 0, 0);
+}
+
+
+/* bouton générer mot de passe */
+#creacompte #generer {
+    padding: 8px 12px;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: none;
+    background-color: transparent;
+    color: #272C2F;
+    border: 1px dashed #272C2F;
+    border-radius: 5px;
+    margin-top: 8px;
+    transition: 0.4s;
+}
+
+#creacompte #generer:hover {
+    color: #000000;
+    border: 1px solid #000000;
+    transition: 0.4s;
+}

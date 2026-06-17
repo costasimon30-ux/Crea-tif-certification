@@ -1,0 +1,10 @@
+/* ============================================================
+   RESET
+   Ignorer les padding et margin de la page en englobant tout
+   ============================================================ */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}

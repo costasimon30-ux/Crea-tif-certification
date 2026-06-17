@@ -1,0 +1,462 @@
+/* ============================================================
+        STRUCTURE DE PAGE
+   ============================================================ */
+    body {
+        padding: 0;
+        margin: 0;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+        height: 100vh;
+    }
+    
+    section {
+        display: flex;
+        height: 100%;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    #illustrationrdv {
+        width: 35%;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+    }
+    #illustrationrdv img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #formulairelogin {
+        width: 65%;
+        height: auto;
+        background-color: #686B62;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
+
+    #formulairelogin h1 {
+        font-family: sans-serif;
+        margin: 40px;
+        letter-spacing: 2px;
+        font-size: 45px;
+        text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+        color: #686B62;
+        font-weight: 500;
+    }
+
+
+
+
+
+/* ============================================================
+        BOITE LOGIN
+   ============================================================ */
+    #login-container {
+        background-color: #EBF0F1;
+        min-height: 300px;
+        width: 80%;
+        border-radius: 5px;
+        padding: 25px;
+    }
+
+    #login-container h2 {
+        color: #D2794F;
+        font-family: sans-serif;
+        margin-bottom: 13px;
+        font-size: 25px;
+        font-weight: 600;
+    }
+
+    #entrezid {
+        font-size: 18px;
+        color: #878b7f;
+        font-family: sans-serif;
+        font-weight: 550;
+        letter-spacing: 1px;
+        margin-bottom: 13px;
+    }
+
+/*Changement de boite pour mot de passe*/
+        #login-container.cacher {
+            display: none;
+        }
+    
+/* ============================================================
+        BOITE MOT DE PASSE
+   ============================================================ */
+/* formulaire mot de passe caché */
+    #pass-container {
+        display: none;
+    }
+/* formulaire mot de passe affiché */
+    #pass-container.afficher {
+        display: block;
+        min-height: 500px;
+        width: 80%;
+        border-radius: 5px;
+        position: relative;
+        overflow: hidden;
+        font-family: sans-serif;
+    }
+
+/*Rappel du log de connexion*/
+    #logdeconnexion {
+        background-color: #1E2425;
+        height: 200px;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        padding: 15px;
+    }
+
+    #logdeconnexion h2 {
+        font-size: 25px;
+        color: #AE9A54;
+    }
+
+    .loginentré {
+        font-size: 20px;
+        color: #D2B758;
+    }
+
+    .retoursurlogin {
+        font-size: 20px;
+        color: #969C92;
+        cursor: pointer;
+        transition: 0.4s;
+    }
+
+    .retoursurlogin:hover {
+        color: #EBF0F1;
+        transition: 0.4s;
+    }
+
+    #logininjecté {
+        color: #D2794F;
+        padding-left: 25px;
+    }
+
+
+/*Entrer le mot de passe*/
+    #enterpword {
+        background-color: #EBF0F1;
+        height: 300px;
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        padding: 15px;
+    }
+    #enterpword h2 {
+        color: #999C9B;
+    }
+    #affpass {
+        width: 100%;
+        text-align: left;
+        color: #CED0D0;
+        transition: 0.4s;
+        margin-top: 5px;
+    }
+    #affpass:hover {
+        color: #999C9B;
+        transition: 0.4s;
+        cursor: pointer;
+    }
+
+/*Mot de passe oublié ?*/
+    #passoublie {
+        width: 100%;
+        color: #CED0D0;
+        transition: 0.4s;
+        text-align: left;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+    #passoublie:hover {
+        color: #999C9B;
+        transition: 0.4s;
+    }
+
+/* ============================================================
+        CHAMPS INPUTS & LABELS
+   ============================================================ */
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+    }
+
+    .input-group {
+        position: relative;
+        width: 100%;
+        margin-bottom: 13px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .user-input {
+        width: 100%;
+        height: 60px;
+        border: none;
+        border-bottom: 3px solid #D2794F;
+        background: none;
+        outline: none;
+    }
+
+.labelinput {
+    position: absolute;
+    font-family: sans-serif;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #D2794F;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 2px;
+    cursor: text;
+    transition: 0.5s;
+    pointer-events: none; /* Pour que le clic passe à travers le label vers l'input */
+}
+
+/* Label actif pour le login */
+.labelinput.active {
+    top: 0;
+    left: 0px;
+    transform: translateY(0);
+    font-size: 12px;
+    transition: 0.5s;
+}
+
+/* Label actif pour le pass */
+#enterpword .labelinput.active {
+    opacity: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.2s;
+}
+
+/* ============================================================
+        BOUTONS
+   ============================================================ */
+#loginsuivant {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Texte du bouton Suivant*/
+    #login-container input[value] {
+        font-family: sans-serif;
+        letter-spacing: 1px;
+        font-size: 20px;
+        font-weight: 800;
+        color: #999999;
+    }
+
+/* Bouton suivant désactivé */
+    #login-container input[type=submit]:disabled {
+        width: 30%;
+        height: 40px;
+        border: none;
+        background-color: #bebebe;
+        border-radius: 20px;
+        cursor: not-allowed;
+        transition: 0.4s;
+    }
+
+/* Bouton suivant activé */
+    #login-container input[type=submit].active {
+        width: 30%;
+        height: 40px;
+        background: none;
+        border: 3px solid #D2794F;
+        border-radius: 20px;
+        color: #D2794F;
+        cursor: pointer;
+        transition: 0.4s;
+    }
+
+    #login-container input[type=submit].active:hover {
+        background-color: #D2794F;
+        color: #EBF0F1;
+        border: 3px solid #EBF0F1;
+        transition: 0.4s;
+    }
+
+/*Texte du bouton Valider*/
+    .btsubmit {
+        font-family: sans-serif;
+        letter-spacing: 1px;
+        font-size: 20px;
+        font-weight: 800;
+        color: #999999;
+        margin-bottom: 20px;
+    }
+
+/*Bouton Valider désactivé*/
+    .btsubmit:disabled {
+        width: 100%;
+        height: 40px;
+        border: none;
+        background-color: #bebebe;
+        border-radius: 20px;
+        cursor: not-allowed;
+        transition: 0.4s;
+    }
+
+/*Bouton Valider activé*/
+    .btsubmit.active {
+        width: 100%;
+        height: 40px;
+        background: none;
+        border: 3px solid #D2794F;
+        border-radius: 20px;
+        color: #D2794F;
+        cursor: pointer;
+        transition: 0.4s;
+    }
+
+    .btsubmit.active:hover {
+        background-color: #D2794F;
+        color: #EBF0F1;
+        border: 3px solid #EBF0F1;
+        transition: 0.4s;
+    }
+
+
+/* ============================================================
+        COMPTE CLIENT
+   ============================================================ */
+    #compteclient p {
+        color: #8f9189;
+        font-size: 18px;
+    }
+    
+    #compteclient a {
+        text-decoration: none;
+        cursor: pointer;
+        font-size: 18px;
+        color: #D2794F;
+        transition: 0.4s;
+    }
+    #compteclient a:hover {
+        color: #fe7b00;
+        transition: 0.4s;
+    }
+
+
+/* ============================================================
+        POPUP MOT DE PASSE OUBLIE
+   ============================================================ */
+    /*Contenu et structure de la popup*/
+        #pop {
+            display: none;
+            font-family: sans-serif;
+        }
+
+        #pop.afficher {
+            display: block;
+        }
+
+        .conteneur {
+            position: relative;
+        }
+
+        .popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .popup .conteneur {
+            width: 500px;
+            background-color: #EBF0F1;
+            padding: 15px 25px 15px 25px;
+            border-radius: 10px;
+        }
+
+        .popup .conteneur h1 { 
+            font-weight: 550;
+            text-align: center;
+            color: #fe7b00;
+        }
+
+        #consignepop {
+            padding-left: 30px;
+            color: #686B62;
+        }
+
+    /*gestion champ email*/
+        #champmailbtpop {
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: auto;
+        }
+        #champmailpop {
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #999C9B;
+            outline: none;
+        }
+        #champmailpop.active {
+            background-color: #C6F3DD;
+        }
+
+    /* Bouton pour fermer la popup */
+        .popup .close {
+            /* Positionnement dans le coin de la modale */
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            
+            /* dimension du Cercle */
+            width: 25px;
+            height: 25px;
+            
+            /* Centrage de la pitite croix*/
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            /* visuel du cercle*/
+            background-color: #000000;
+            color: #ffffff;
+            border-radius: 50%;
+            border: 1px solid #808080;
+            cursor: pointer;
+            
+            /* Ajustements croix */
+            font-size: 20px;
+            line-height: 1;
+            padding-bottom: 2px;
+            
+            /* Animation */
+            transition: all 0.4s ease;
+            z-index: 10;
+        }
+
+        .close:hover {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #000000;
+            border-color: #000000;
+            transform: rotate(90deg);
+        }
+

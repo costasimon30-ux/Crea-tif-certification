@@ -1,0 +1,51 @@
+#cookiesaccept {
+    background-color: #ffaf46;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    font-size: 14px;
+    text-align: center;
+    border-top: 2px dashed black;
+    z-index: 99999;
+    min-height: 300px;
+    font-family: sans-serif;
+}
+#cookiesaccept div {
+    text-align: left;
+    width: 60%;
+    margin: 80px auto auto auto;
+}
+#cookiesaccept span {
+    font-weight: bold;
+}
+#cookiesaccept.cacher {
+    display: none;
+}
+
+#cookiesaccept a {
+    text-decoration: none;
+    color: rgb(59, 59, 59);
+    transition: 0.4s;
+}
+#cookiesaccept a:hover {
+    color: aliceblue;
+    transition: 0.4s;
+}
+#cookiesaccept button {
+    padding: 5px 20px;
+    margin-left: 20px;
+    outline: none;
+    background: none;
+    cursor: pointer;
+    border: 1px solid #ff7b00;
+    color: #ff7b00;
+    font-size: 20px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+#cookiesaccept button:hover {
+    background-color: #D2691E;
+    color: #FFF8DC;
+    transition: 0.4s;
+}

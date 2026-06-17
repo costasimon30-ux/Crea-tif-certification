@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prendre RDV</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/scroll.css">
+    <link rel="stylesheet" href="css/cookies.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/petitecran.css">
+    <link rel="stylesheet" href="css/rdv.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+
+    <div id="burgernav">
+        <a href="index.html">Accueil</a>
+        <a href="coiffeur.html">Coiffeur</a>
+        <a href="barbier.html">Barbier</a>
+        <a href="rdv.html" class="actif">Prendre RDV</a>
+    </div>
+
+
+    <header>
+        <div id="logo">
+            <i class="fa-solid fa-scissors"></i>
+            <p><a href="index.html">Créa'Tif</a></p>
+        </div>
+        <div id="boutonsheader">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="coiffeur.html">Coiffeur</a></li>
+                <li><a href="barbier.html">Barbier</a></li>
+                <li class="actif"><a href="rdv.html">Prendre RDV</a></li>
+            </ul>
+        </div>
+        <div id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+
+<section>
+    <div id="illustrationrdv">
+        <img src="img/cct.jpg" alt="Illustration">
+    </div>
+
+    <div id="formulairelogin">
+        <h1>Connexion</h1>
+
+        <form id="login-container">
+            <h2>Bienvenue</h2>
+            <p id="entrezid">Entrez votre identifiant</p>
+            <div class="input-group">
+                <label for="user-login" class="labelinput">Login</label>
+                <input type="text" name="login" class="user-input" id="user-login" required>
+            </div>
+            <button type="submit" id="btn-suivant" class="btsubmit loginsuivant" disabled>Suivant</button>
+        </form>
+
+        
+        <div id="pass-container">
+            <div id="logdeconnexion">
+                <h2>Identifiant</h2>
+                <div class="loginentré"></div> 
+                <p class="retoursurlogin"><i class="fa-solid fa-angles-left"></i> Modifier le login</p>
+            </div>
+            
+
+            <form action="traitement.html" method="get" id="enterpword">
+                <h2>Entrez votre mot de passe</h2>
+                <div class="input-group">
+                    <label for="pass" class="labelinput">Votre mot de passe</label>
+                    <input type="password" name="pass" class="user-input" id="pass" required>
+                </div>
+                <p id="affpass"><i class="fa-solid fa-caret-right"></i> Afficher le mot de passe</p>
+                <input type="submit" value="Valider" id="btn-valider" class="btsubmit" disabled>
+                <p id="passoublie"><i class="fa-solid fa-caret-right"></i> Mot de passe oublié ?</p>
+            </form>
+        </div>
+        
+
+        <div id="compteclient">
+            <p>Pas encore de compte client ? <a href="creer-compte.html">Créez votre compte</a></p>
+        </div>
+    </div>
+</section>
+
+
+    <footer>
+        <div id="footerprestations" class="footers">
+            <p>Nos prestations</p>
+            <ul>
+                <li>Coupe homme et femme</li>
+                <li>Coloration</li>
+                <li>Mèches et balayage</li>
+                <li>Soins capillaires</li>
+                <li>Barbier</li>
+            </ul>
+        </div>
+        <div id="footernavigation" class="footers">
+            <p>Navigation</p>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="coiffeur.html">Coiffeur</a></li>
+                <li><a href="barbier.html">Barbier</a></li>
+                <li><a href="rdv.html">Prendre RDV</a></li>
+            </ul>
+        </div>
+        <div id="droitsreseaux" class="footers">
+            <p>&copy; All rights reserved</p>
+            <div id="reseaux">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <div id="pop">
+        <div class="popup">
+            <div class="conteneur animate__animated">
+                <div class="close">&times;</div>
+                <h1>Mot de passe oublié ?</h1>
+                <p id="consignepop"><i class="fa-solid fa-arrow-right-to-bracket"></i> Entrez votre adresse email :</p>
+                <div id="champmailbtpop">
+                    <input type="email" id="champmailpop" >
+                    <input type="submit" value="Envoyer" id="btn-validermailpop" class="btsubmit" disabled>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cookiesaccept">
+        <div>
+            <p>
+            <span>Ce site web utilise des cookies</span><br>
+            Les cookies nous permettent de personnaliser le contenu des annonces, d'offrir des fonctionnalités<br>
+            relatives aux médias sociaux et d'analyser notre trafic. Nous partageons également des informations<br>
+            sur l'utilisation de notre site avec nos partenaires de médias sociaux, de publicité et d'analyse; qui<br>
+            peuvent combiner celles-ci avec d'autres informations que vous leur avez fournies ou qu'ils ont<br>
+            collectées lors de votre utilisation de leurs services.<br>
+            <a href="https://www.google.com/"><i>Refuser les cookies.</i></a> En refusant les cookies, vous quitterez alors notre site.
+        </div> 
+            <button onclick="acceptCookies()">accepter</button>
+        </p>
+    </div>
+
+    <script src="Librairie js-cookie/js-cookie.min.js"></script>
+    <script class="js" src="script.js"></script>
+</body>
+</html>
